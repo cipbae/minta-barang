@@ -17,7 +17,7 @@
                     <div class="mt-2 text-3xl font-bold text-yellow-600">{{ $data['pending'] }}</div>
                 </div>
                 <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg p-6 border-l-4 border-green-500">
-                    <div class="text-sm font-medium text-gray-500">Permintaan Disetujui</div>
+                    <div class="text-sm font-medium text-gray-500">Permintaan Disetujuiiiiii</div>
                     <div class="mt-2 text-3xl font-bold text-green-600">{{ $data['disetujui'] }}</div>
                 </div>
             </div>
